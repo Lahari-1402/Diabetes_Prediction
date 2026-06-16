@@ -126,10 +126,7 @@ Prediction: Not Diabetic
 
 ## 👩‍💻 Author
 
-**Lahari Grandhi **
+**Lahari Grandhi**
 
 If you found this project useful, please consider giving it a ⭐ on GitHub.
 
-**Grandhi Lahari**
-
-If you found this project useful, please consider giving it a ⭐ on GitHub.
